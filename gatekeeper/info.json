@@ -1,5 +1,5 @@
 {
-  "author": ["you"],
+  "author": ["DaMeowMan"],
   "name": "Gatekeeper",
   "short": "Join approval: the owner gets a DM for every new member and answers yes or no.",
   "description": "New members have to be approved first. The bot DMs the approver (the server owner by default) with the new member's info, and a yes-style reply lets them in while a no-style reply tells them they were denied and kicks them. Themed, cute embeds included.",
