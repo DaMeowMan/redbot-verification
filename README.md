@@ -27,15 +27,41 @@ Text-to-speech in voice channels using Microsoft Edge voices. Integrates with Re
 [p]gate preview
 ```
 
-### EdgeSpeech setup
-Requires the Audio cog and the `edge-tts` package.
+### EdgeSpeech setup (this one is finicky)
+
+EdgeSpeech needs `edge-tts`. Downloader often fails to install the requirement even when the package is available, so do it manually first.
+
+**Docker (recommended):**
 ```
-[p]pip install edge-tts
+docker exec -it <container_name> pip install edge-tts
+```
+
+**Then either:**
+
+1. Try the normal install again:
+```
+[p]cog install vibecogs edgespeech
+[p]load edgespeech
+```
+
+2. Or if Downloader keeps failing, just drop the folder into your actual cog path (check with `[p]paths`) and load it:
+```
+docker cp /path/to/edgespeech <container_name>:/mycogs/edgespeech
+[p]load edgespeech
+```
+
+After it's loaded:
+```
 [p]slash enablecog edgespeech
 [p]slash sync
 ```
 
 Then use `/tts` while in a voice channel.
+
+**Notes:**
+- Requires the Audio cog.
+- Check your real cog path with `[p]paths` — it is often `/mycogs`, not `/data/cogs`.
+- If Downloader says the requirement failed after you already installed `edge-tts`, just load the cog manually. The package is already there.
 
 ## Source
 
