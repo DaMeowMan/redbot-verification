@@ -1,0 +1,13 @@
+{
+  "author": ["you"],
+  "name": "Gatekeeper",
+  "short": "Join approval: the owner gets a DM for every new member and answers yes or no.",
+  "description": "New members have to be approved first. The bot DMs the approver (the server owner by default) with the new member's info, and a yes-style reply lets them in while a no-style reply tells them they were denied and kicks them. Themed, cute embeds included.",
+  "install_msg": "Set it up with `[p]gate memberrole`, `[p]gate enable`, then try `[p]gate preview`.",
+  "requirements": [],
+  "min_bot_version": "3.5.0",
+  "min_python_version": [3, 10, 0],
+  "tags": ["verification", "join", "approval", "moderation"],
+  "type": "COG",
+  "end_user_data_statement": "This cog temporarily stores the IDs of members who are waiting for approval, and removes them once a decision is made or the member leaves."
+}
