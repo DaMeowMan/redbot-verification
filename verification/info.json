@@ -1,0 +1,9 @@
+{
+    "author": ["DaMeowMan"],
+    "description": "Simple manual verification system. Auto-assigns Unverified role + DM on join. Admins verify with [p]verify.",
+    "install_msg": "Thanks for installing Verification. Run `[p]verisetup` to configure the roles.",
+    "short": "Manual verification with DM on join",
+    "tags": ["verification", "moderation", "roles"],
+    "min_bot_version": "3.5.0",
+    "end_user_data_statement": "This cog stores role IDs per guild for the verification system."
+}
