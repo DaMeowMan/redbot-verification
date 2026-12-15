@@ -1,62 +1,42 @@
-# redbot-verification
+# vibe-cogs
 
-Simple Redbot cog for manual member verification.
+Personal Redbot cogs.
 
-## What it does
+## Cogs in this repo
 
-1. When someone joins the server:
-   - They automatically get the **Unverified** role
-   - The bot DMs them:  
-     `Hey! To get verified in the server, please DM **@catman365**.`
+### Gatekeeper
+Join approval system. New members are held until the approver (server owner by default) answers yes or no in a DM (supports buttons + natural language replies). Soft, cute embeds.
 
-2. You (or any admin) run:
-   ```
-   [p]verify @user
-   ```
-   - Removes the Unverified role
-   - Gives the Member role
-   - DMs the user: `You have been verified. Welcome!`
+### EdgeSpeech
+Text-to-speech in voice channels using Microsoft Edge voices. Integrates with Red's Audio cog — pauses the current track, speaks, then resumes.
 
-## Installation
-
-```bash
-[p]repo add verification https://github.com/DaMeowMan/redbot-verification
-[p]cog install verification verification
-[p]load verification
-```
-
-## Setup (one-time)
-
-1. Create two roles in your server:
-   - `unverified`
-   - `Member`
-
-2. Make sure the bot's highest role is **above** both of those roles.
-
-3. Run these commands:
+## Install
 
 ```
-[p]verisetup unverified @unverified
-[p]verisetup member @Member
+[p]repo add vibecogs https://github.com/DaMeowMan/redbot-verification
+[p]cog install vibecogs gatekeeper
+[p]cog install vibecogs edgespeech
+[p]load gatekeeper
+[p]load edgespeech
 ```
 
-4. Check the settings anytime with:
-
+### Gatekeeper setup
 ```
-[p]verisetup show
+[p]gate memberrole @Member
+[p]gate enable
+[p]gate preview
 ```
 
-## Commands
+### EdgeSpeech setup
+Requires the Audio cog and the `edge-tts` package.
+```
+[p]pip install edge-tts
+[p]slash enablecog edgespeech
+[p]slash sync
+```
 
-| Command | Description | Permission |
-|---------|-------------|------------|
-| `[p]verify @user` | Verify a member | Manage Roles / Admin |
-| `[p]verisetup unverified @role` | Set the Unverified role | Manage Server |
-| `[p]verisetup member @role` | Set the Member role | Manage Server |
-| `[p]verisetup show` | Show current role settings | Manage Server |
+Then use `/tts` while in a voice channel.
 
-## Notes
+## Source
 
-- The bot needs **Manage Roles** permission.
-- If a user has DMs closed, the join message and verification message will silently fail (they still get the roles).
-- Only people with Manage Roles (or Admin) can use `[p]verify`.
+Full source for both cogs is also available as `vibe-cogs.zip` if you prefer to drop them into your cogs folder manually.
