@@ -1,0 +1,13 @@
+{
+  "author": ["DaMeowMan"],
+  "name": "TempRooms",
+  "short": "/room makes a private temporary voice and text channel for the people you pick.",
+  "description": "Pick a name, a few people and an optional time (up to 48 hours). The bot creates a voice channel and a text channel only those people can see, then deletes both when time is up. Expiry times are stored as timestamps, so bot restarts and docker updates don't matter.",
+  "install_msg": "Run `[p]slash enablecog temprooms` and `[p]slash sync`, then use `/room`.",
+  "requirements": [],
+  "min_bot_version": "3.5.0",
+  "min_python_version": [3, 10, 0],
+  "tags": ["voice", "channels", "private", "temporary", "slash"],
+  "type": "COG",
+  "end_user_data_statement": "This cog stores the ID of the member who created each temporary room until the room is deleted."
+}
